@@ -1,0 +1,2 @@
+2026-07-21T10:15:02Z | INFO | trading_bot.client | API request | method=POST path=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1784600102000, 'recvWindow': 5000}
+2026-07-21T10:15:03Z | INFO | trading_bot.client | API response | status=200 payload={'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '117250.50'}
